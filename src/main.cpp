@@ -10,7 +10,7 @@ int main() {
 
     for (mpz_class i = 1; i <= aim_num; i++) {
         mpz_class num = i;
-        times=0
+        times=0;
         while (num != 1) {
             if (mpz_even_p(num.get_mpz_t())) {
                 num /= 2;
