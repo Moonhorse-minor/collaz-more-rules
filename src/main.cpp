@@ -1,5 +1,6 @@
 #include <iostream>
 #include <gmpxx.h>
+// add a set that can check the repeated number
 using namespace std;
 
 int main() {
