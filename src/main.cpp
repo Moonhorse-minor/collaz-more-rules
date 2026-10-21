@@ -1,5 +1,6 @@
 #include <iostream>
 #include <gmpxx.h>
+#include <ctime>
 // #include <vector>
 // #include <algorithm>
 
@@ -16,6 +17,7 @@ void rule(mpz_class *num) {
 }
 
 int main() {
+    int begin_time = clock();
     mpz_class aim_num;
     cout << "Test numbers from 1 up to: ";
     cin >> aim_num;
@@ -41,6 +43,8 @@ int main() {
         //valid_nums.push_back(i);
         cout << i << " tested"<<"\n";
     }
+    int end_time = clock();
     cout<<"all tested"<<endl;
+    cout << "Time taken: " << (end_time - begin_time)/1000000.0 << " s" << endl;
     return 0;
 }
