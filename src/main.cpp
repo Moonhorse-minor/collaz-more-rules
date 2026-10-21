@@ -6,7 +6,7 @@
 
 using namespace std;
 
-void rule(mpz_class *num) {
+void rule1(mpz_class *num) {
     if (mpz_even_p((*num).get_mpz_t())) {
         (*num) /= 2;
         //times+=1;
@@ -31,7 +31,7 @@ int main() {
             //     //cout << num << " passed"<<"\n";
             //     break;
             // }
-            rule(&num);
+            rule1(&num);
         //     if (mpz_even_p(num.get_mpz_t())) {
         //         num /= 2;
         //         //times+=1;
