@@ -27,7 +27,7 @@ int main() {
             rule1(&num);
             step_count++;
      }
-     if (step_count > 500) {
+     if (step_count > 600) {
                 cout << i << " tested with " << step_count << " steps" << "\n";
         }
         //cout << i << " tested with " << step_count << " steps" << "\n";
