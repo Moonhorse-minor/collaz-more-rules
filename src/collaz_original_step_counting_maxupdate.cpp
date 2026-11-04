@@ -13,7 +13,7 @@ void rule1(mpz_class *num) {
 
 int main() {
     int step_count;
-    mpz_class aim_num = 10000000000;
+    mpz_class aim_num = 1000000000;
     mpz_class start_num = 1;
     mpz_class max_num = 0;
     //cout << "start from: ";
