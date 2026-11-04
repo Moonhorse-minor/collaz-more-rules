@@ -26,11 +26,10 @@ int main() {
         while (num != 1) {
             rule1(&num);
             step_count++;
-            if (step_count > 500) {
-                cout << i << " tested with " << step_count << " steps" << "\n";
-                break;
-            }
      }
+     if (step_count > 500) {
+                cout << i << " tested with " << step_count << " steps" << "\n";
+        }
         //cout << i << " tested with " << step_count << " steps" << "\n";
     }
     cout<<"all tested"<<endl;
