@@ -1,23 +1,10 @@
 #include <iostream>
 #include <gmpxx.h>
+#include "rules.hpp"
 
 using namespace std;
 
-void rule1(mpz_class *num) {
-    if (mpz_even_p((*num).get_mpz_t())) {
-        (*num) /= 2;
-    } else {
-        (*num) = (*num) * 3 + 1;
-    }
-}
 
-void rule2(mpz_class *num) {
-    if (mpz_even_p((*num).get_mpz_t())) {
-        (*num) /= 2;
-    } else {
-        (*num) = (*num) * 3 - 1;
-    }
-}
 
 int main() {
     mpz_class aim_num;
@@ -31,7 +18,7 @@ int main() {
         mpz_class num = i;
         //times=0;
         while (num != 1) {
-            rule1(&num);
+            rule2(&num);
         }
         cout << i << " tested"<<"\n";
     }
