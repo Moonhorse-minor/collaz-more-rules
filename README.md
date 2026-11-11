@@ -1,3 +1,5 @@
+compile: g++ parse_steps.cpp -o parse_steps.out  -lgmp -lgmpxx -O3
+
 # rule 1
 ## odd -> *3+1
 ## even -> /2
