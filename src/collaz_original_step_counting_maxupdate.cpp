@@ -17,13 +17,10 @@ int main() {
     for (mpz_class i = start_num; i <= aim_num; i++) {
         mpz_class num = i;
         step_count = 0;
-        while (num != 1) {
-            rule1(&num);
-            step_count++;
-     }
-     if (step_count > max_num) {
-                max_num = step_count;
-                cout << i << " tested with " << step_count << " steps" << "\n";
+        check(1, true, num, rule1);
+        if (step_count > max_num) {
+            max_num = step_count;
+            cout << i << " tested with " << step_count << " steps" << "\n";
         }
         //cout << i << " tested with " << step_count << " steps" << "\n";
     }

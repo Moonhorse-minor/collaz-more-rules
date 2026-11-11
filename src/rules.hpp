@@ -14,3 +14,12 @@ void rule2(mpz_class *num) {
         (*num) = (*num) * 3 - 1;
     }
 }
+
+void check(mpz_class endnum, bool out, mpz_class &num, void (*rule)(mpz_class *)) {
+    while (num != endnum) {
+        rule(&num);
+        if (out) {
+            std::cout << num << "\n";
+        }
+    }
+}
