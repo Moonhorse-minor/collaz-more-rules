@@ -15,3 +15,7 @@ compile: g++ parse_steps.cpp -o parse_steps.out  -lgmp -lgmpxx -O3
 ### 9 26 13 38 19 56 28 14 7 5
 ### 10 5 14 7
 ### 13 38 19 56 28 14 7 5
+
+# rule3
+## odd -> *3+1
+## 4n -> /4

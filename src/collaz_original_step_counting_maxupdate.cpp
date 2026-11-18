@@ -17,7 +17,7 @@ int main() {
     for (mpz_class i = start_num; i <= aim_num; i++) {
         mpz_class num = i;
         step_count = 0;
-        check(false, 1, true, num, rule1);
+        check(false, 1, true, num, RULE);
         if (step_count > max_num) {
             max_num = step_count;
             cout << i << " tested with " << step_count << " steps" << "\n";
