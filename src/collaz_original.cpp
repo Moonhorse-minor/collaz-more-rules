@@ -16,7 +16,7 @@ int main() {
     long long times;
     for (mpz_class i = start_num; i <= aim_num; i++) {
         mpz_class num = i;
-        check(1, true, num, rule1);
+        check(false, 1, true, num, rule1);
         cout << i << " tested"<<"\n";
     }
     cout<<"all tested"<<endl;
