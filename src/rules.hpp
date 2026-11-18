@@ -23,7 +23,7 @@ void rule3(mpz_class *num) {
     if (mpz_divisible_ui_p((*num).get_mpz_t(), 4)) {
         (*num) /= 4;
     } else {
-        (*num) = (*num) * 3 + 1;
+        (*num) = (*num) * 3 - 2;
     }
 }
 
