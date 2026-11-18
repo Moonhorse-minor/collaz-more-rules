@@ -4,13 +4,13 @@ LDLIBS    += -lgmpxx -lgmp
 
 SOURCES   := $(wildcard *.cpp)
 OBJECTS   := $(SOURCES:.cpp=.o)
-PROGRAMS  := $(SOURCES:.cpp=)
+PROGRAMS  := $(SOURCES:.cpp=.out)
 
 .PHONY: all clean
 
 all: $(PROGRAMS)
 
-$(PROGRAMS): %: %.o
+$(PROGRAMS): %.out: %.o
 	$(CXX) $(LDFLAGS) -o $@ $< $(LDLIBS)
 
 # Compile each source file into its own object file.
