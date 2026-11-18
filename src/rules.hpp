@@ -2,7 +2,7 @@
 #include <algorithm>
 #include <iostream>
 #include <gmpxx.h>
-#define RULE rule3
+#define RULE rule4
 void rule1(mpz_class *num) {
     if (mpz_even_p((*num).get_mpz_t())) {
         (*num) /= 2;
@@ -24,6 +24,14 @@ void rule3(mpz_class *num) {
         (*num) /= 4;
     } else {
         (*num) = (*num) * 3 - 2;
+    }
+}
+
+void rule4(mpz_class *num) {
+    if (mpz_perfect_square_p((*num).get_mpz_t())) {
+        mpz_sqrt((*num).get_mpz_t(), (*num).get_mpz_t());
+    } else {
+        (*num) += 1;
     }
 }
 

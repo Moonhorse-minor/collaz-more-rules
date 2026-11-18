@@ -19,3 +19,7 @@ compile: g++ parse_steps.cpp -o parse_steps.out  -lgmp -lgmpxx -O3
 # rule3
 ## odd -> *3-2
 ## 4n -> /4
+
+# rule4
+## square -> root
+## else -> +1
