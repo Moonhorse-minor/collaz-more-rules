@@ -8,7 +8,7 @@ settings.json
 /tmp
 /CompilerIdCXX
 CMakeCXXCompilerId.cpp
-*.ninja
+
 *.cmake
 .ninja_log
 .ninja_deps
@@ -17,3 +17,4 @@ CMakeCXXCompilerId.cpp
 CMakeConfigureLog.yaml
 TargetDirectories.txt
 CMakeDetermineCompilerABI_CXX.bin
+*.ninja

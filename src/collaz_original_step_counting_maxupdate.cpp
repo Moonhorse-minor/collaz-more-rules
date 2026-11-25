@@ -13,7 +13,7 @@ int main() {
     //cin >> start_num;
     //cout << "up to: ";
     //cin >> aim_num;
-    long long times;
+    // long long times;
     for (mpz_class i = start_num; i <= aim_num; i++) {
         mpz_class num = i;
         step_count = 0;
