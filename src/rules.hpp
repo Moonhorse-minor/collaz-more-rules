@@ -66,5 +66,6 @@ void check(bool condition, mpz_class endnum, bool out, mpz_class &num, void (*ru
                 std::cout << num << "\n";
             }
         }
+        std::cout << "has repeated"<< "\n";
     }
 }
