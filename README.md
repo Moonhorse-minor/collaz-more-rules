@@ -37,4 +37,4 @@ cd src
 mkdir build
 cd build
 cmake ..
-ninja
+make

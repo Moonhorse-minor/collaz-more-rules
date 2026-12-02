@@ -18,3 +18,4 @@ CMakeConfigureLog.yaml
 TargetDirectories.txt
 CMakeDetermineCompilerABI_CXX.bin
 *.ninja
+CMakeCache.txt
