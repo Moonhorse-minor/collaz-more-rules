@@ -29,3 +29,9 @@ compile: g++ parse_steps.cpp -o parse_steps.out  -lgmp -lgmpxx -O3
 ## else even -> /2
 ## else odd -> *3-1
 ## aim -> 3
+
+run:
+cd src
+build:
+cd src/build
+ninja
