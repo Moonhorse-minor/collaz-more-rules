@@ -2,7 +2,7 @@
 #include <algorithm>
 #include <iostream>
 #include <gmpxx.h>
-#define RULE rule5
+#define RULE rule1
 void rule1(mpz_class *num) {
     if (mpz_even_p((*num).get_mpz_t())) {
         (*num) /= 2;
@@ -55,13 +55,17 @@ void check(bool condition, mpz_class endnum, bool out, mpz_class &num, void (*ru
         }
     } else if (condition) {
         std::vector<mpz_class> sequence;
-        while (num != endnum && std::find(sequence.begin(), sequence.end(), num) == sequence.end()) {
+        bool repeated = false;
+        while (num != endnum) {
+            if (std::find(sequence.begin(), sequence.end(), num) != sequence.end()) {
+                std::cout << num << " has repeated" << "\n";
+                break;
+            }
             sequence.push_back(num);
             rule(&num);
             if (out) {
                 std::cout << num << "\n";
             }
         }
-        std::cout << "has repeated"<< "\n";
     }
 }
