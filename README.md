@@ -30,8 +30,11 @@ compile: g++ parse_steps.cpp -o parse_steps.out  -lgmp -lgmpxx -O3
 ## else odd -> *3-1
 ## aim -> 3
 
-run:
+# run:
 cd src
-build:
-cd src/build
+# build:
+cd src
+mkdir build
+cd build
+cmake ..
 ninja
