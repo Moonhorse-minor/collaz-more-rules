@@ -37,17 +37,13 @@ void rule4(mpz_class *num) {
 
 void rule5(mpz_class *num) {
     mpz_class eleven_n = (*num) * 11;
-    if (mpz_perfect_square_p(eleven_n.get_mpz_t())) {
-        mpz_sqrt((*num).get_mpz_t(), eleven_n.get_mpz_t());
-    } 
-    else if (mpz_even_p((*num).get_mpz_t())) {
-        (*num) /= 2;
-    } 
-    else {
-        (*num) = (*num) * 3 - 1;
+    mpz_class s, r;
+    mpz_sqrtrem(s.get_mpz_t(), r.get_mpz_t(), eleven_n.get_mpz_t());
+    if (r > s) {
+        s += 1;
     }
+    *num = s;
 }
-
 
 void check(bool condition, mpz_class endnum, bool out, mpz_class &num, void (*rule)(mpz_class *)) {
     if (!condition) {
