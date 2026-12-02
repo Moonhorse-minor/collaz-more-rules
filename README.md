@@ -39,3 +39,4 @@ cd build
 cmake ..
 make
 ls
+choose which program you want to run
