@@ -1,4 +1,4 @@
-<h3> compile an individual file:<h3> <h6><ul>g++ parse_steps.cpp -o parse_steps.out  -lgmp -lgmpxx -O3</ul></h6>
+<h3> compile an individual file:<h3> <h6><ul>g++ parse_steps.cpp -o filename.out  -lgmp -lgmpxx -O3</ul></h6>
 
 # rule 1
 ## odd -> *3+1
