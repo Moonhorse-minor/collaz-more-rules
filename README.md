@@ -37,13 +37,13 @@
 ## aim -> 3
 
 # build:
-<p> cd src</p>
-<p> rm -rf build </p>
-<p> mkdir build</p>
-<p> cd build</p>
-<p> cmake ..</p>
-<p> make</p>
-<p> ls</p>
+<ul> cd src</ul>
+<ul> rm -rf build </ul>
+<ul> mkdir build</ul>
+<ul> cd build</ul>
+<ul> cmake ..</ul>
+<ul> make</ul>
+<ul> ls</ul>
 
 # run:
 ### cd src
