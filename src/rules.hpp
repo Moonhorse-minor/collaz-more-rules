@@ -2,7 +2,7 @@
 #include <algorithm>
 #include <iostream>
 #include <gmpxx.h>
-#define RULE rule1
+#define RULE rule2
 void rule1(mpz_class *num) {
     if (mpz_even_p((*num).get_mpz_t())) {
         (*num) /= 2;
