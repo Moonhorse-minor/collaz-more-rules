@@ -19,11 +19,11 @@
 ### aim -> 5
 
 # rule3
-## odd -> *3-2
 ## 4n -> /4
+## oth -> *3-2
 
 ## when it comes to 5, it keeps calculating for a long time
-## aim -> not sure
+## aim -> 1, 2, 3 的組合可以算，其他的目前未找到結果
 
 # rule4
 ## square -> root
