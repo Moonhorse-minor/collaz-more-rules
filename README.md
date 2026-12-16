@@ -3,14 +3,12 @@
 # rule 1
 ## odd -> *3+1
 ## even -> /2
-
 ### 4 -> 2 -> 1 -> 4 ...
 ### aim -> 1
 
 # rule2
 ## odd -> *3-1
 ## even -> /2
-
 ### 5 14 7
 ### 9 26 13 38 19 56 28 14 7 5
 ### 10 5 14 7
@@ -21,7 +19,6 @@
 # rule3
 ## 4n -> /4
 ## oth -> *3-2
-
 ## when it comes to 5, it keeps calculating for a long time
 ## aim -> 1, 2, 3 的組合可以算，其他的目前未找到結果
 
@@ -34,7 +31,6 @@
 ## 11n -> root -> round
 ## else even -> /2
 ## else odd -> *3-1
-
 ## aim -> 3
 
 # build:
