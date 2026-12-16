@@ -2,7 +2,7 @@
 #include <algorithm>
 #include <iostream>
 #include <gmpxx.h>
-#define RULE rule3
+#define RULE rule4
 void rule1(mpz_class *num) { // 原本的考拉茲猜想的規則
     if (mpz_even_p((*num).get_mpz_t())) {
         (*num) /= 2;

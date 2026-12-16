@@ -28,7 +28,7 @@
 # rule4
 ## square -> root
 ## else -> +1
-## aim -> 1
+## aim -> 1, 2, 3
 
 # rule5
 ## 11n -> root -> round
