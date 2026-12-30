@@ -38,7 +38,7 @@
 ## 3n -> *3 -1
 ## 5n -> /5
 ## else -> *3 +1
-## aim -> 121
+## aim -> 1, 121
 # build:
 cd src
 rm -rf build

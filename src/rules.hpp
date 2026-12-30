@@ -2,7 +2,7 @@
 #include <unordered_set>
 #include <gmpxx.h>
 
-#define RULE rule1
+#define RULE rule6
 
 struct MpzHash {
     std::size_t operator()(const mpz_class& x) const {

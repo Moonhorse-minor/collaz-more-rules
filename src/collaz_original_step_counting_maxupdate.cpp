@@ -1,7 +1,6 @@
 #include <iostream>
 #include <gmpxx.h>
 #include "rules.hpp"
-
 using namespace std;
 
 int main() {

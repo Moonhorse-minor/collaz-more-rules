@@ -1,7 +1,6 @@
 #include <iostream>
 #include <gmpxx.h>
 #include "rules.hpp"
-
 using namespace std;
 
 
@@ -19,7 +18,7 @@ int main() {
     // long long times;
     for (mpz_class i = start_num; i <= aim_num; i++) {
         mpz_class num = i;
-        check(false, aim, false, num, RULE);
+        check(false, aim, true, num, RULE);
         cout << i << " tested"<<"\n";
     }
     cout<<"all tested"<<endl;
